@@ -1,7 +1,7 @@
 # Tarkvara analüüs
 ## Laohaldustarkvara
 
-**Funktisoonid**
+**Funktsioonid**
 * Laohaldus
 > * Kauba/toodte liikumine laos
 > * Kauba/ toodete lisamine
