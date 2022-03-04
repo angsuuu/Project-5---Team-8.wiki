@@ -15,7 +15,7 @@
 * Efektiivne töökorraldus
 * Vead viia miinimumi
 * Lihtne ja kiiresti omandatav
-* Vajadusel lihtne tööd üle võtta või pasu teha
+* Vajadusel lihtne tööd üle võtta või paus teha 
 * Teavitus, mis annab märku kui toode hakkab otsa saama
 * Pidevat uuenev tarkvara
 
