@@ -1,5 +1,5 @@
 # Tarkvara analüüs
-## Laohaldustarkvara (ERPLY)
+## Laohaldustarkvara
 
 **Funktisoonid**
 * Laohaldus
