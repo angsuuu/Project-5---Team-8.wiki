@@ -3,8 +3,8 @@
 
 **Funktsioonid**
 * Laohaldus
-> * Kauba/toodte liikumine laos
-> * Kauba/ toodete lisamine
+> * Kauba/toodete liikumine laos
+> * Kauba/toodete lisamine
 > * Toodete muutmine
 > * Toodete kustutamine
 > * Toodete tagastus
@@ -20,7 +20,7 @@
 * Pidevat uuenev tarkvara
 
 **Kasutajad/rollid**
-* Admin - kasutaja konto registreerimine/loomine, kasutajakonto kustutamine, sisselogimine, õiguste haldamine
+* Admin - kasutajakonto registreerimine/loomine, kasutajakonto kustutamine, sisselogimine, õiguste haldamine
 * Laotöötaja - sisselogimine, toodete lisamine, toodete kustutamine, toodete muutmine, tellimuste vaatamine, tellimuste komplekteerimine, toodete tagastus, inventuur
 * Müügimees - toodete laojäägi vaatamine
 
