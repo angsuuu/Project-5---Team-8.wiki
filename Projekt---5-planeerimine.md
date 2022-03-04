@@ -4,7 +4,7 @@
 **Funktisoonid**
 * Laohaldus
 > * Kauba/toodte liikumine laos
-> * Kauba/ toodete vastuvõtmine
+> * Kauba/ toodete lisamine
 > * Toodete muutmine
 > * Toodete kustutamine
 > * Toodete tagastus
